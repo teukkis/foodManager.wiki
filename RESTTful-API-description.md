@@ -93,11 +93,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: 
 *
-To make use of full capabilities of Food Manager API, you can manage completely your household in terms of food. There is no need to worry while doing groceries if have or if you don't have tomatoes or milk in your fridge or pasta in your larder, because all items are stored in your personal account available through Food Manager API. In addition, you can create shopping lists, search public recipes or your own private recipes and create them of course. The whole system will be synchronized all the time, so all food item are automatically added to the storage after doing groceries.
+To make use of full capabilities of Food Manager API, you can manage completely your household in terms of food. There is no need to worry while doing groceries if have or if you don't have tomatoes or milk in your fridge or pasta in your larder, because all items are stored in your personal account available through Food Manager API. In addition, you can create shopping lists, search public recipes or your own private recipes and create them of course. The whole system will be synchronized all the time, so every food items are automatically added to the storage after doing groceries.
 
 Personal account includes recipes you created and recipes added from external database using some other public API. Personal recipes are only accessible by the owner of that account, but it is possible to make your recipe publicly available. Also, there are lists of food items you already have and shopping lists for adding new items to your home storage. 
 
-We came up with the idea of Food Manager, because there has to be easier way to do groceries than remember to check everytime what food items we already have home and what we need to buy. Offering endpoints for recipes is just a bonus.
+We came up with the idea of Food Manager, because there has to be easier way to do groceries than remember to check everytime what food items we already have home and what do we still need. Offering endpoints for recipes is just a bonus.
 *
 
 ## Main concepts and relations
