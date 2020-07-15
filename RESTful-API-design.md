@@ -115,10 +115,19 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|  Resource name | Resource url                             | Resource description |
+|:-------------: |:----------------------------------------:|:--------------------:|
+|users           | /api/users                               |Contains all registered users |
+|user            | /api/users/{username}                    |One registered user|
+|recipes         | /api/recipes                             |Contains all public recipes |
+|private_recipes | /api/{username}/recipes                  |Contains all private recipes of one account |
+|private_recipe  | /api/{username}/recipes/{recipe_name}    |One recipe of the user |
+|shopping_lists  | /api/{username}/shopping_list            |Contains all shopping lists of one account |
+|shopping_list   | /api/{username}/shopping_list/{list_name}|One shopping list of the user |
+|ingredients     | /api/ingredients                         |A list of known ingredients |
+|ingredient      | /api/ingredients/{ingredient}            |One known ingredient |
+|pantry          | /api/{username}/pantry                   |content of the pantry |
+|pantry_items    | /api/{username}/pantry/{item}            |One item in the pantry |
 
 
 :pencil2: *Draw here your state machine diagram*
