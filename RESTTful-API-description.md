@@ -223,7 +223,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+*
+BigOven Api offers endpoints for searching recipes, building a shopping list, get images and reviews of various recipes. Which overlaps with our API for the most part. There are also authentication and authorization enabled, but we are not planning to implement any complex functionalities in that area.
+
+According to their words, BigOven is REST-based. In this case, the API provides json responses with proper status codes, but not hypermedia. A shopping list can be build and managed using get, post, put and delete commands. The API can be categorized as CRUD app. 
+
+1 fine cookie and 3 yummy tummies utilizes bigOven api.
+
+*
 
 
 
