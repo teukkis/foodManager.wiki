@@ -170,14 +170,19 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
+|               | **GET**|**POST**|**PUT**|**DELETE**|
+|:------------: |:------:|:-----:|:------:|:--------:|
+|users          |X|X||| 
+|user           |X||X|X| 
+|recipes        |X|X|||
+|private_recipes|X|X|||
+|private_recipe |X||X|X|
+|shopping_lists |X|X|||
+|shopping_list  |X||X|X|
+|ingredients    |X|X|||
+|ingredient     |X||X||
+|pantry         |X|X|||
+|pantry_item    |X||X|X|
 
 
 ## API design
