@@ -91,7 +91,14 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: 
+*
+To make use of full capabilities of Food Manager API, you can manage completely your household in terms of food. There is no need to worry while doing groceries if have or if you don't have tomatoes or milk in your fridge or pasta in your larder, because all items are stored in your personal account available through Food Manager API. In addition, you can create shopping lists, search public recipes or your own private recipes and create them of course. The whole system will be synchronized all the time, so every food items are automatically added to the storage after doing groceries.
+
+Personal account includes recipes you created and recipes added from external database using some other public API. Personal recipes are only accessible by the owner of that account, but it is possible to make your recipe publicly available. Also, there are lists of food items you already have and shopping lists for adding new items to your home storage. 
+
+We came up with the idea of Food Manager, because there has to be easier way to do groceries than remember to check everytime what food items we already have home and what do we still need. Offering endpoints for recipes is just a bonus.
+*
 
 ## Main concepts and relations
 ---
@@ -139,7 +146,10 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: 
+*
+#
+*
 
 
 
@@ -223,7 +233,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+*
+BigOven Api offers endpoints for searching recipes, building a shopping list, get images and reviews of various recipes. Which overlaps with our API for the most part. There are also authentication and authorization enabled, but we are not planning to implement any complex functionalities in that area.
+
+According to their words, BigOven is REST-based. In this case, the API provides json responses with proper status codes, but not hypermedia. A shopping list can be build and managed using get, post, put and delete commands. The API can be categorized as CRUD app. 
+
+1 fine cookie and 3 yummy tummies utilizes bigOven api.
+
+*
 
 
 
