@@ -120,6 +120,7 @@ You can get a maximum of 2.5 points after completing this section.
 |users           | /api/users                               |Contains all registered users |
 |user            | /api/users/{username}                    |One registered user|
 |recipes         | /api/recipes                             |Contains all public recipes |
+|recipe         | /api/recipes/{recipe_name}                             |One public recipe |
 |private_recipes | /api/{username}/recipes                  |Contains all private recipes of one account |
 |private_recipe  | /api/{username}/recipes/{recipe_name}    |One recipe of the user |
 |shopping_lists  | /api/{username}/shopping_list            |Contains all shopping lists of one account |
