@@ -174,17 +174,17 @@ ___
 
 |               | **GET**|**POST**|**PUT**|**DELETE**|
 |:------------: |:------:|:-----:|:------:|:--------:|
-|users          |X|X||| 
-|user           |X||X|X| 
-|recipes        |X|X|||
-|private_recipes|X|X|||
-|private_recipe |X||X|X|
-|shopping_lists |X|X|||
-|shopping_list  |X||X|X|
-|ingredients    |X|X|||
-|ingredient     |X||X||
-|pantry         |X|X|||
-|pantry_item    |X||X|X|
+|users          |Fetch all users|Create a new user||| 
+|user           |Fetch one user||modify user|delete user| 
+|recipes        |Fetch all public recipes|Create a new public recipe|||
+|private_recipes|Fetch all private recipes|Create a new private recipe|||
+|private_recipe |Fetch one private recipe||Create a new private recipe|Delete recipe|
+|shopping_lists |Fetch a list of shopping lists|create a new shopping list|||
+|shopping_list  |Fetch one shopping list||modify shopping list|delete shopping list|
+|ingredients    |Fetch all known ingredients|add new ingredient to the database|||
+|ingredient     |Fetch one ingredient||modify that ingredient||
+|pantry         |Fetch a pantry|create a new pantry|||
+|pantry_item    |Fetch one item of that pantry||modify an item in the pantry|delete an item from the pantry|
 
 
 ## API design
