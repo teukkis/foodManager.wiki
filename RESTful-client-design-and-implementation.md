@@ -163,7 +163,7 @@ Entry
 [[images/start.png]]
 
 Login
-[[images/Login.png]]
+[[images/loginPage.png]]
 
 Profile
 [[images/Profile.png]]
