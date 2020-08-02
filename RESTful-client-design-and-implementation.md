@@ -116,7 +116,7 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
-[[images/clientStates.png]]
+
 
 ## Client design
 ### GUI layout
@@ -191,6 +191,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+
+[[images/clientStates.png]]
 
 ## Client implementation
 
