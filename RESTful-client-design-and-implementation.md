@@ -77,6 +77,10 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+:pencil2: *Write here your text*
+
+A client application for Food Manager REST API offers an easy way to manage groceries. The purpose is to create an account in which to store all the information about shopping lists and the contents of the pantry at that time. A shopping list contains food items, which have been/will be added from food storage (equivalent for grocery store). Food items can be edited and then added to the pantry if everything looks good. After eating a food item, it can be deleted from the pantry. Everything is handled through a private account. Account information is editable, and the account can be deleted if not needed anymore.
+
 ### Functional requirements
 
 ---
@@ -116,7 +120,7 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
-
+[[images/clientUseCase.png]]
 
 ## Client design
 ### GUI layout
