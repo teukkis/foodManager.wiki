@@ -159,6 +159,21 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+Entry
+[[images/start.png]]
+
+Login
+[[images/Login.png]]
+
+Profile
+[[images/Profile.png]]
+
+Shopping list
+[[images/shoppingList.png]]
+
+Pantry
+[[images/pantry.png]]
+
 ### Screen workflow
 
 ---
