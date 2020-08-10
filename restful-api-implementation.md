@@ -74,7 +74,18 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+|**Resource name** | **URI** |**GET**|**POST**|**PUT**|**DELETE** | **Description**|
+|:------: |:-------:|:-----:|:--------------:|:-------------:|:-----------------: |:--------:|
+|UserCollection|/api/users/|x|x|||All users|
+|UserItem|/api/users/\<username\>|x||x|x|One user| 
+|FoodItemCollection|/api/fooditems/\<fooditem\>|x|x|||All fooditems aka ingredients|
+|FoodItemItem|/api/fooditems/|x||||One fooditem|  
+|ShoppingListCollection|/api/users/\<username\>/shoppinglists/|x|x|||All shopping lists of an user| 
+|ShoppingListItem|/api/users/\<username\>/shoppinglists/|x|x|x|x|One shopping list of an user|
+|ShoppingListFoodItem|/api/users/\<username\>/shoppinglists/\<name\>/\<fooditem\>|||x|x|A fooditem in a shopping list|
+|PantryCollection|/api/users/\<username\>/pantry/|x|x|||Pantry of an user|
+|PantryFoodItem|/api/users/\<username\>/pantry/\<fooditem\>|x|||x|A fooditem in a pantry|    
 
 
 
