@@ -203,7 +203,11 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 :pencil2: *Write here your text*
 
 #### Client 1
-API can be used as a simple cloud based shopping list. Creating an account makes it possible to have all the private data stored in cloud.
+API can be used as a simple cloud based shopping list. 
+
+#### Client 2
+Household manager, where client makes use of the pantry the API is offering in addition to the shopping list. It is more advanced than simple shopping list and it lets the client keep all the food items in sync. Food items to be bought, have already or have eaten.
+Creating an account makes it possible to have all the private data stored in cloud. 
 
 
 
