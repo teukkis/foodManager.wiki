@@ -111,14 +111,14 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 **User**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|None|unique id for user|primary key, auto increment|| 
+|id|integer|Unique|unique id for user|primary key, auto increment|| 
 |username|string|Maximum length 64, unique, not nullable|users username||| 
 |email|string|Maximum length 64, unique, not nullable|users email||| 
 
 **FoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|None|unique id for fooditem|primary key, auto increment|Foreign key in shoppinglist fooditem and pantryfooditem|
+|id|integer|Unique|unique id for fooditem|primary key, auto increment|Foreign key in shoppinglist fooditem and pantryfooditem|
 |name|string|Maximum length 64, unique, not nullable|name of the fooditem eg. apple||| 
 |type|string|Maximum length 64, nullable|type of the fooditem eg. fruit||| 
 ||||||| 
@@ -126,12 +126,9 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 ShoppingList
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-||||||| 
-||||||| 
+|id|integer|Unique|unique id for shoppinglist|primary key, auto increment||
+|owner_id|integer|not nullable|indicates which user owns the shoppinglist|foreign key|| 
+|name|string|Maximum length 64, not nullable|name of the shoppinglist|||
 
 **ShoppingListFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
