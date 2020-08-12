@@ -202,6 +202,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
+#### Client 1
+API can be used as a simple cloud based shopping list. Creating an account makes it possible to have all the private data stored in cloud.
+
+
 
 
 ## Related work
@@ -258,7 +262,7 @@ According to their words, BigOven is REST-based. In this case, the API provides 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||Teemu Varsala| 4h | 
 |||| 
 |||| 
 |||| 
