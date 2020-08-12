@@ -127,7 +127,7 @@ ShoppingList
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|Unique|unique id for shoppinglist|primary key, auto increment|Foreign key in shoppinglistfooditem|
-|owner_id|integer|integer values|indicates which user owns the shoppinglist|unique, not nullable|foreign key to user| 
+|owner_id|integer|integer values|indicates which user owns the shoppinglist|not nullable|foreign key to user| 
 |name|string|Maximum length 64|name of the shoppinglist|not nullable||
 
 **ShoppingListFoodItem**
