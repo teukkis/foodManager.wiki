@@ -78,10 +78,14 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 ### client
-Current login functionality is for demonstration purposes only, which means that login works by requesting a user by it's username. Password is not needed. All the private content can be requested by just typing an URL in the address bar. Login/register page can be a little confusing, because there are no separet pages for them, just two buttons for handling different tasks.
+Current login functionality is for demonstration purposes only, which means that login works by requesting a user by it's username. Password is not needed. All the private content can be requested by just typing an URL in the address bar. 
+
+Login/register page can be a little confusing, because there are no separet pages for them, just two buttons for handling different tasks.
 
 ### Server
-There are no authentication or authorization on server side. shoppingListFoodItem model has fields for storing unit and quantity of an food item, but pantryFoodItem does not store that information.
+There are no authentication or authorization on server side. 
+
+shoppingListFoodItem model has fields for storing unit and quantity of an food item, but pantryFoodItem does not store that information.
 
 
 ## Lessons learnt
