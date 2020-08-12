@@ -78,14 +78,15 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 ### client
-Current login functionality is for demonstration purposes only, which means that login works by requesting a user by it's username. Password is not needed. All the private content can be requested by just typing an URL in the address bar. 
+Current login functionality is for demonstration purposes only, which means that login works by requesting a user by it's username. Password is not needed. All the private content can be requested by just typing an URL in the address bar. One solution for that is using web tokens, which will be stored in Localstorage of the browser. In real world, private data should be accessed using passwords, which makes it necessary to have password check in the future.
 
-Login/register page can be a little confusing, because there are no separet pages for them, just two buttons for handling different tasks.
+Login/register page can be a little confusing, because there are no separet pages for them, just two buttons for handling different tasks. Solution is to have two different pages for each task to avoid misconceptions.
 
 ### Server
-There are no authentication or authorization on server side. 
+There are no authentication or authorization on server side. Private data should be accessed only through strong authentication and authorization.
+One solution is to generate a token when login, which is stored in the browser. This way makes it possible to keep server statelessness and follow REST principles. And every time when client is requesting private information, token will be validated and unauthorized persons cannot get the information.
 
-shoppingListFoodItem model has fields for storing unit and quantity of an food item, but pantryFoodItem does not store that information.
+shoppingListFoodItem model has fields for storing unit and quantity of an food item, but pantryFoodItem does not store that information. The solution is to make small changes to the database. This could be useful feature for keeping track of numbers of that specific food item.
 
 
 ## Lessons learnt
