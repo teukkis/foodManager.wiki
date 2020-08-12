@@ -111,24 +111,24 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 **User**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|Unique|unique id for user|primary key, auto increment|| 
-|username|string|Maximum length 64, unique, not nullable|users username||| 
-|email|string|Maximum length 64, unique, not nullable|users email||| 
+|id|integer|integer values|unique id for user|unique, not nullable, auto increment|primary key, foreign key to shoppinglist and pantry| 
+|username|string|Maximum length 64|users username|unique, not nullable|| 
+|email|string|Maximum length 64|users email|unique, not nullable|| 
 
 **FoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|Unique|unique id for fooditem|primary key, auto increment|Foreign key in shoppinglist fooditem and pantryfooditem|
-|name|string|Maximum length 64, unique, not nullable|name of the fooditem eg. apple||| 
-|type|string|Maximum length 64, nullable|type of the fooditem eg. fruit||| 
-||||||| 
+|id|integer|integer values|unique id for fooditem|unique, not nullable, auto increment|primary key, foreign key in shoppinglist fooditem and pantryfooditem|
+|name|string|Maximum length 64|name of the fooditem eg. apple|unique, not nullable|| 
+|type|string|Maximum length 64|type of the fooditem eg. fruit|nullable|| 
+
 
 ShoppingList
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|Unique|unique id for shoppinglist|primary key, auto increment||
-|owner_id|integer|not nullable|indicates which user owns the shoppinglist|foreign key|| 
-|name|string|Maximum length 64, not nullable|name of the shoppinglist|||
+|id|integer|Unique|unique id for shoppinglist|primary key, auto increment|Foreign key in shoppinglistfooditem|
+|owner_id|integer|integer values|indicates which user owns the shoppinglist|unique, not nullable|foreign key to user| 
+|name|string|Maximum length 64|name of the shoppinglist|not nullable||
 
 **ShoppingListFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
