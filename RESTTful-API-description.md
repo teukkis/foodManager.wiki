@@ -209,11 +209,13 @@ API can be used as a simple cloud based shopping list.
 Household manager, where client makes use of the pantry the API is offering in addition to the shopping list. It is more advanced than simple shopping list and it lets the client keep all the food items in sync. Food items: 
 <ul>
     <li>to be bought</li>
-    <li>have been eaten already</li>
-    <li>at home</li>
+    <li>that have  already been eaten</li>
+    <li>that have already been bought</li>
 </ul>
 
-Creating an account makes it possible to have all the private data stored in cloud. 
+#### Client 3
+
+Creating an account makes it possible to have all the private data stored in cloud. Thus, an application for collecting names and their contact information. For example quest list for a wedding.
 
 
 
