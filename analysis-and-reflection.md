@@ -76,7 +76,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+
 ### client
 Current login functionality is for demonstration purposes only, which means that login works by requesting a user by it's username. Password is not needed. All the private content can be requested by just typing an URL in the address bar. One solution for that is using web tokens, which will be stored in Localstorage of the browser. In real world, private data should be accessed using passwords, which makes it necessary to have password check in the future.
 
@@ -124,7 +125,8 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+
 Now we know much more about RESTful APIs, so more careful planning would be the number one improvement. However, must me taken into account that better planning wouldn't have been possible with the experience we had at beginning of this project. We were familiar with CRUD-style applications before, hypermedia was a new thing, but not anymore. Both, server client have been built for utilizing hypermedia.
 
 Database design was one of the most time consuming phases, but it works how it should, while keeping an eye on the best practices of relational database desing.
@@ -167,7 +169,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+
+Implementing RESTful server and client using hypermedia was the most challenging part during the course. Fortunately, the course material helped a lot.
+
+The easiest part was to understand the whole client-server concept and requests and responses between them, because we already had some experience in web development, not Flask though. 
 
 
 
@@ -205,13 +211,19 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: 
+
+The course was very comprehensive and the completion required a lot of hours. I would say, there could be more credits available for students that complete the course. Different technologies that were chosen for the course are not that popular in web development, (in my own experience.) It would have been nice to use those currently most popular technologies, (like node.js, django, vue, angular). However, I understand well why flask and jquery were chosen for the course. Maybe that is a good thing. Like I said, the course was very comprehensive even whitout those huge frameworks.
+
+The possibility to complete this course online should always be one of the options.
+
+Too much documenting for my taste. Server documentation is very useful for future, but in wiki, there are just too many questions.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||Teemu Varsala|1h| 
 |||| 
 |||| 
 |||| 
