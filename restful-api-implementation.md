@@ -75,7 +75,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2:
-|**Resource name** | **URI** |**GET**|**POST**|**PUT**|**DELETE** | **Description**|
+|**Resource name** | **URL** |**GET**|**POST**|**PUT**|**DELETE** | **Description**|
 |:------: |:-------:|:-----:|:--------------:|:-------------:|:-----------------: |:--------:|
 |UserCollection|/api/users/|x|x|||All users|
 |UserItem|/api/users/\<username\>|x||x|x|One user| 
