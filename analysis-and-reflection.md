@@ -125,9 +125,11 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
-Now we know much more about RESTful APIs, so more careful planning would the number one improvement. However, must me taken into account that better planning wouldn't have been possible with the experience we had at beginning of this project. We were familiar with CRUD-style applications before, hypermedia was a new thing, but not anymore. Both, server client have been built for utilizing hypermedia.
+Now we know much more about RESTful APIs, so more careful planning would be the number one improvement. However, must me taken into account that better planning wouldn't have been possible with the experience we had at beginning of this project. We were familiar with CRUD-style applications before, hypermedia was a new thing, but not anymore. Both, server client have been built for utilizing hypermedia.
 
-RESTful React.js client took maybe too much man power to get it done. We think we would try to build python terminal client and leave more hours for extra features, like external public APIs. React has become so popular that we decided to give it a try. Nevertheless, now we have much better touch for creating React front-end applications. 
+Database design was one of the most time consuming phases, but it works how it should, while keeping an eye on the best practices of relational database desing.
+
+RESTful React.js client took maybe too much man power to get it done. We think we would try to build python terminal client and leave more hours for extra features, like making use of external public APIs. React has become so popular that we decided to give it a try. Nevertheless, now we have much better touch for creating React front-end applications. 
 
 
 ## Comments about the project
