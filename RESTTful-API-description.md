@@ -147,7 +147,12 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: 
-*
+
+User has a profile, shopping lists and a pantry. 
+Profile contains information of user's email and username. The pantry lists all single food items what can be found at home. The single item has name and purchase date. 
+Shopping list has a name and food items in it. In shopping list, unit and quantity of an item is editable. Multiple shopping lists form the Shopping lists collection. 
+Food storage includes all food items available to be added to shopping lists. All items are categorized by it's type (vegetable, fruit...)
+
 #
 *
 
