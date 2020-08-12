@@ -275,7 +275,7 @@ According to their words, BigOven is REST-based. In this case, the API provides 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 ||Teemu Varsala| 4h | 
-|||| 
+||Arttu Käyrä| 2h | 
 |||| 
 |||| 
 |||| 
