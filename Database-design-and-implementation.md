@@ -126,14 +126,14 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 **ShoppingList**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|integer values|unique id for shoppinglist|primary key, auto increment|Foreign key in shoppinglistfooditem|
+|id|integer|integer values|unique id for shoppinglist|unique, not nullable, auto increment|primary key, foreign key in shoppinglistfooditem|
 |owner_id|integer|integer values|indicates which user owns the shoppinglist|not nullable|foreign key to user| 
 |name|string|maximum length 64|name of the shoppinglist|not nullable||
 
 **ShoppingListFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|integer values|unique id for shoppinglistfooditem|unique, not nullable, auto increment|| 
+|id|integer|integer values|unique id for shoppinglistfooditem|unique, not nullable, auto increment|primary key| 
 |shopping_list_id|integer|integer values|unique id of shoppinglist||| 
 |fooditem_id|integer|integer values|unique id of fooditem||| 
 |quantity|float|floating point values||nullable||
@@ -142,14 +142,14 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 **Pantry**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|integer values|unique id of pantry|unique, not nullable, auto increment|| 
+|id|integer|integer values|unique id of pantry|unique, not nullable, auto increment|primary key| 
 |owner_id|integer|integer values|id of the owner||| 
 |in_use|boolean|boolean values|whether or not pantry is in use or not||| 
 
 **PantryFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|pantry_id|integer|integer values|id of the pantry||| 
+|pantry_id|integer|integer values|id of the pantry||primary key| 
 |fooditem_id|integer|integer values|id of the fooditem||| 
 |add_date|datetime|datetime values|date time when fooditem was added to pantry|||
 |delete|boolean|boolean values|indicates if fooditem is deleted from the pantry (the information could be used for suggestions etc)|||
