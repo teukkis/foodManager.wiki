@@ -112,23 +112,23 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|integer values|unique id for user|unique, not nullable, auto increment|primary key, foreign key to shoppinglist and pantry| 
-|username|string|Maximum length 64|users username|unique, not nullable|| 
-|email|string|Maximum length 64|users email|unique, not nullable|| 
+|username|string|maximum length 64|users username|unique, not nullable|| 
+|email|string|maximum length 64|users email|unique, not nullable|| 
 
 **FoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|integer values|unique id for fooditem|unique, not nullable, auto increment|primary key, foreign key in shoppinglist fooditem and pantryfooditem|
-|name|string|Maximum length 64|name of the fooditem eg. apple|unique, not nullable|| 
-|type|string|Maximum length 64|type of the fooditem eg. fruit|nullable|| 
+|name|string|maximum length 64|name of the fooditem eg. apple|unique, not nullable|| 
+|type|string|maximum length 64|type of the fooditem eg. fruit|nullable|| 
 
 
 **ShoppingList**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|Unique|unique id for shoppinglist|primary key, auto increment|Foreign key in shoppinglistfooditem|
+|id|integer|integer values|unique id for shoppinglist|primary key, auto increment|Foreign key in shoppinglistfooditem|
 |owner_id|integer|integer values|indicates which user owns the shoppinglist|not nullable|foreign key to user| 
-|name|string|Maximum length 64|name of the shoppinglist|not nullable||
+|name|string|maximum length 64|name of the shoppinglist|not nullable||
 
 **ShoppingListFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -136,7 +136,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |shopping_list_id|integer||||| 
 |fooditem_id|integer||||| 
 |quantity|float|||||
-|unit|string|Maximum length 16||||
+|unit|string|maximum length 16||||
 
 **Pantry**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
