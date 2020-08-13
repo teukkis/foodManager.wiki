@@ -123,7 +123,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |type|string|Maximum length 64|type of the fooditem eg. fruit|nullable|| 
 
 
-ShoppingList
+**ShoppingList**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|Unique|unique id for shoppinglist|primary key, auto increment|Foreign key in shoppinglistfooditem|
