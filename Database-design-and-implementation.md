@@ -149,7 +149,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 **PantryFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|pantry_id|integer|integer values|id of the pantry||primary key| 
+|pantry_id|integer|integer values|id of the pantry|unique, not nullable, auto increment|primary key| 
 |fooditem_id|integer|integer values|id of the fooditem||| 
 |add_date|datetime|datetime values|date time when fooditem was added to pantry|||
 |delete|boolean|boolean values|indicates if fooditem is deleted from the pantry (the information could be used for suggestions etc)|||
