@@ -156,6 +156,9 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+Database diagram
+[[images/db_diagram.png]]
+
 ## Database implementation
 ---
 <details>
