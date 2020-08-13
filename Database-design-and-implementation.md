@@ -133,26 +133,25 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 **ShoppingListFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|shopping_list_id|integer||||| 
+|fooditem_id|integer||||| 
+|quantity|float|||||
+|unit|string|Maximum length 16||||
 
 **Pantry**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer||||| 
+|owner_id|integer||||| 
+|in_user|boolean||||| 
 
 **PantryFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|pantry_id|integer|integer values|id of the pantry||| 
+|fooditem_id|integer|integer values|id of the fooditem||| 
+|add_date|datetime|datetime values|date time when fooditem was added to pantry|||
+|delete|boolean|boolean values|indicates if fooditem is deleted from the pantry (the information could be used for suggestions etc)|||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
