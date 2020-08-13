@@ -133,17 +133,18 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 **ShoppingListFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|shopping_list_id|integer||||| 
-|fooditem_id|integer||||| 
-|quantity|float|||||
-|unit|string|maximum length 16||||
+|id|integer|integer values|unique id for shoppinglistfooditem|unique, not nullable, auto increment|| 
+|shopping_list_id|integer|integer values|unique id of shoppinglist||| 
+|fooditem_id|integer|integer values|unique id of fooditem||| 
+|quantity|float|floating point values||nullable||
+|unit|string|maximum length 16||nullable||
 
 **Pantry**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer||||| 
-|owner_id|integer||||| 
-|in_user|boolean||||| 
+|id|integer|integer values|unique id of pantry|unique, not nullable, auto increment|| 
+|owner_id|integer|integer values|id of the owner||| 
+|in_use|boolean|boolean values|whether or not pantry is in use or not||| 
 
 **PantryFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
