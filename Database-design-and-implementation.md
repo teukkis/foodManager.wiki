@@ -291,7 +291,7 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Db design, implementation, documentation and testing|Artu Käyrä|14h| 
 |||| 
 |||| 
 |||| 
