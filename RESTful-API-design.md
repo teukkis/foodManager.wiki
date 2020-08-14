@@ -309,10 +309,14 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: *Write here your text*
-*Addressability*, each resource has its own URI
-*Uniform interface*, API uses methods GET, POST, PUT, DELETE
-*Connectedness*, Resources are connected to each other: for example when user is created, a pantry and shopping list is also created for the user. Also, the use of hypermedia connects resources through the responses: for example, when you get the information of a user, you also get controls that can be used to add a shopping list for the user. 
-*Statlessness*, The server side does not have a state, basically meaning that any client can do any request, any time, and in any order to the server. 
+
+Addressability: each resource has its own URI
+
+Uniform interface: API uses methods GET, POST, PUT, DELETE
+
+Connectedness: Resources are connected to each other: for example when user is created, a pantry and shopping list is also created for the user. Also, the use of hypermedia connects resources through the responses: for example, when you get the information of a user, you also get controls that can be used to add a shopping list for the user. 
+
+Statlessness: The server side does not have a state, basically meaning that any client can do any request, any time, and in any order to the server. 
 
 
 
