@@ -134,23 +134,23 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|integer values|unique id for shoppinglistfooditem|unique, not nullable, auto increment|primary key| 
-|shopping_list_id|integer|integer values|unique id of shoppinglist||| 
-|fooditem_id|integer|integer values|unique id of fooditem||| 
-|quantity|float|floating point values||nullable||
-|unit|string|maximum length 16||nullable||
+|shopping_list_id|integer|integer values|unique id of shoppinglist|not nullable|foreign key to shoppinglist| 
+|fooditem_id|integer|integer values|unique id of fooditem|not nullable|foreign key to fooditem| 
+|quantity|float|floating point values|quantity of the fooditem e.g 1.5|nullable||
+|unit|string|maximum length 16|unit of the quantity eg. kg|nullable||
 
 **Pantry**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|integer values|unique id of pantry|unique, not nullable, auto increment|primary key| 
-|owner_id|integer|integer values|id of the owner||| 
+|owner_id|integer|integer values|id of the owner|not nullable|foreign key to user| 
 |in_use|boolean|boolean values|whether or not pantry is in use or not||| 
 
 **PantryFoodItem**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |pantry_id|integer|integer values|id of the pantry|unique, not nullable, auto increment|primary key| 
-|fooditem_id|integer|integer values|id of the fooditem||| 
+|fooditem_id|integer|integer values|id of the fooditem|not nullable|foreign key to fooditem| 
 |add_date|datetime|datetime values|date time when fooditem was added to pantry|||
 |delete|boolean|boolean values|indicates if fooditem is deleted from the pantry (the information could be used for suggestions etc)|||
 
